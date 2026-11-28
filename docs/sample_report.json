@@ -1,0 +1,83 @@
+{
+  "summary": "4 events",
+  "chain": [
+    {
+      "index": 0,
+      "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+      "hash": "2e374990b6296449a789de3ae8dbac3ddc960031b7636472413b14b1383e306d",
+      "event": {
+        "date": "2026-01-01",
+        "amount": "1200",
+        "account": "A",
+        "description": "invoice 1",
+        "payee": "Acme Ltd",
+        "to": "Acme Ltd",
+        "from": "A",
+        "name": "Acme Ltd",
+        "counterparty": "Acme Ltd",
+        "source": "ledger",
+        "watch": "Acme Ltd",
+        "value": "1200"
+      }
+    },
+    {
+      "index": 1,
+      "previous": "2e374990b6296449a789de3ae8dbac3ddc960031b7636472413b14b1383e306d",
+      "hash": "b7d3e29fba3e248f2558e29db0e1881fc3d4a2bfc001ab09cd51f835d8b0a9dd",
+      "event": {
+        "date": "2026-01-02",
+        "amount": "-350",
+        "account": "A",
+        "description": "office supplies",
+        "payee": "Office Co",
+        "to": "Office Co",
+        "from": "A",
+        "name": "Office Co",
+        "counterparty": "Office Co",
+        "source": "bank",
+        "watch": "Other Ltd",
+        "value": "-350"
+      }
+    },
+    {
+      "index": 2,
+      "previous": "b7d3e29fba3e248f2558e29db0e1881fc3d4a2bfc001ab09cd51f835d8b0a9dd",
+      "hash": "c0c6a79a8a65b55502c9ad657c3faef9197e1da41ba8cadadbc0616a0e7a75da",
+      "event": {
+        "date": "2026-01-03",
+        "amount": "9800",
+        "account": "B",
+        "description": "deposit",
+        "payee": "B",
+        "to": "B",
+        "from": "A",
+        "name": "Branch B",
+        "counterparty": "Branch B",
+        "source": "bank",
+        "watch": "",
+        "value": "9800"
+      }
+    },
+    {
+      "index": 3,
+      "previous": "c0c6a79a8a65b55502c9ad657c3faef9197e1da41ba8cadadbc0616a0e7a75da",
+      "hash": "33ceaa303dc45ceb21b1580317831a3fe168153b925c7523537244233906a35d",
+      "event": {
+        "date": "2026-01-04",
+        "amount": "-9800",
+        "account": "B",
+        "description": "transfer out",
+        "payee": "C",
+        "to": "C",
+        "from": "B",
+        "name": "Entity C",
+        "counterparty": "Entity C",
+        "source": "ledger",
+        "watch": "",
+        "value": "-9800"
+      }
+    }
+  ],
+  "integrity_ok": true,
+  "head": "33ceaa303dc45ceb21b1580317831a3fe168153b925c7523537244233906a35d"
+}

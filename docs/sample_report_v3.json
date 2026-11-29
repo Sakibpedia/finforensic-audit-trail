@@ -1,0 +1,2027 @@
+{
+  "summary": "87 events",
+  "chain": [
+    {
+      "index": 0,
+      "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+      "hash": "f16341c547385d7d6d58c38d8db4227f9b9c53d4f2955e1c6bdff94d270be39a",
+      "event": {
+        "date": "2026-01-01",
+        "account": "ACC002",
+        "name": "Entity 11",
+        "payee": "Payee 09",
+        "amount": "3806.34",
+        "description": "ordinary payment",
+        "from": "ACC011",
+        "to": "ACC002"
+      }
+    },
+    {
+      "index": 1,
+      "previous": "f16341c547385d7d6d58c38d8db4227f9b9c53d4f2955e1c6bdff94d270be39a",
+      "hash": "f7a934eb22c15265244c4ccd6b8d2ba2f02e552b9ca3a939799dd01243caa7fc",
+      "event": {
+        "date": "2026-01-02",
+        "account": "ACC004",
+        "name": "Entity 20",
+        "payee": "Payee 10",
+        "amount": "2235.10",
+        "description": "ordinary payment",
+        "from": "ACC010",
+        "to": "ACC009"
+      }
+    },
+    {
+      "index": 2,
+      "previous": "f7a934eb22c15265244c4ccd6b8d2ba2f02e552b9ca3a939799dd01243caa7fc",
+      "hash": "889d2aaa28549f32fede060d875d6d2bb695e2918cd5bc288a8abbc6f4f5ce7e",
+      "event": {
+        "date": "2026-01-03",
+        "account": "ACC012",
+        "name": "Entity 16",
+        "payee": "Payee 13",
+        "amount": "3096.83",
+        "description": "ordinary payment",
+        "from": "ACC008",
+        "to": "ACC004"
+      }
+    },
+    {
+      "index": 3,
+      "previous": "889d2aaa28549f32fede060d875d6d2bb695e2918cd5bc288a8abbc6f4f5ce7e",
+      "hash": "5e09f6338d0e8f7c233d7d43ec068afc771a1fe8f40139a022aa2e2a9a1d274a",
+      "event": {
+        "date": "2026-01-04",
+        "account": "ACC001",
+        "name": "Entity 20",
+        "payee": "Payee 02",
+        "amount": "460.73",
+        "description": "ordinary payment",
+        "from": "ACC002",
+        "to": "ACC008"
+      }
+    },
+    {
+      "index": 4,
+      "previous": "5e09f6338d0e8f7c233d7d43ec068afc771a1fe8f40139a022aa2e2a9a1d274a",
+      "hash": "03a1e779d5925cae4df549da064859aaed3896570c7ae0954408885f1a720d72",
+      "event": {
+        "date": "2026-01-05",
+        "account": "ACC001",
+        "name": "Entity 16",
+        "payee": "Payee 11",
+        "amount": "1270.65",
+        "description": "ordinary payment",
+        "from": "ACC007",
+        "to": "ACC005"
+      }
+    },
+    {
+      "index": 5,
+      "previous": "03a1e779d5925cae4df549da064859aaed3896570c7ae0954408885f1a720d72",
+      "hash": "929c8e5c246051b2f4c2f181deb80760348c9ec4363f3148f929928d4b0aa682",
+      "event": {
+        "date": "2026-01-06",
+        "account": "ACC006",
+        "name": "Entity 12",
+        "payee": "Payee 13",
+        "amount": "1517.85",
+        "description": "ordinary payment",
+        "from": "ACC012",
+        "to": "ACC009"
+      }
+    },
+    {
+      "index": 6,
+      "previous": "929c8e5c246051b2f4c2f181deb80760348c9ec4363f3148f929928d4b0aa682",
+      "hash": "1b5c0e81921edd6063c868cc972c2e0fd808bcb486bea09dfe933f71a6244ba3",
+      "event": {
+        "date": "2026-01-07",
+        "account": "ACC011",
+        "name": "Entity 03",
+        "payee": "Payee 12",
+        "amount": "1374.77",
+        "description": "ordinary payment",
+        "from": "ACC009",
+        "to": "ACC009"
+      }
+    },
+    {
+      "index": 7,
+      "previous": "1b5c0e81921edd6063c868cc972c2e0fd808bcb486bea09dfe933f71a6244ba3",
+      "hash": "d27be6c43723099321956b86c99f4ad4f4793181b706065f2875241bbda17f64",
+      "event": {
+        "date": "2026-01-08",
+        "account": "ACC005",
+        "name": "Entity 10",
+        "payee": "Payee 08",
+        "amount": "580.74",
+        "description": "ordinary payment",
+        "from": "ACC011",
+        "to": "ACC012"
+      }
+    },
+    {
+      "index": 8,
+      "previous": "d27be6c43723099321956b86c99f4ad4f4793181b706065f2875241bbda17f64",
+      "hash": "3a50e6c5323b123fe93d6a9efbffdb743d5276c6549be62512b2c04e5522c551",
+      "event": {
+        "date": "2026-01-09",
+        "account": "ACC012",
+        "name": "Entity 19",
+        "payee": "Payee 05",
+        "amount": "118.46",
+        "description": "ordinary payment",
+        "from": "ACC012",
+        "to": "ACC006"
+      }
+    },
+    {
+      "index": 9,
+      "previous": "3a50e6c5323b123fe93d6a9efbffdb743d5276c6549be62512b2c04e5522c551",
+      "hash": "eb1c83613cd435b9b7fe021d3232ac3609f678613d932d3c030df6f24b857664",
+      "event": {
+        "date": "2026-01-10",
+        "account": "ACC006",
+        "name": "Entity 15",
+        "payee": "Payee 07",
+        "amount": "380.92",
+        "description": "ordinary payment",
+        "from": "ACC010",
+        "to": "ACC009"
+      }
+    },
+    {
+      "index": 10,
+      "previous": "eb1c83613cd435b9b7fe021d3232ac3609f678613d932d3c030df6f24b857664",
+      "hash": "8afb5a5217f14d7864819dc1d665cc386259b44a0d91e10a1fad6c189976b81f",
+      "event": {
+        "date": "2026-01-11",
+        "account": "ACC008",
+        "name": "Entity 04",
+        "payee": "Payee 07",
+        "amount": "2035.31",
+        "description": "ordinary payment",
+        "from": "ACC010",
+        "to": "ACC008"
+      }
+    },
+    {
+      "index": 11,
+      "previous": "8afb5a5217f14d7864819dc1d665cc386259b44a0d91e10a1fad6c189976b81f",
+      "hash": "180c5e934b56806b498c677a4c65c427c412a3a5d5712cf41b641f6181fc4eed",
+      "event": {
+        "date": "2026-01-12",
+        "account": "ACC007",
+        "name": "Entity 17",
+        "payee": "Payee 05",
+        "amount": "3381.02",
+        "description": "ordinary payment",
+        "from": "ACC010",
+        "to": "ACC008"
+      }
+    },
+    {
+      "index": 12,
+      "previous": "180c5e934b56806b498c677a4c65c427c412a3a5d5712cf41b641f6181fc4eed",
+      "hash": "77af6f0b3d7515e83edcd1ff8b68850373997735ea06ff3703e818985867173a",
+      "event": {
+        "date": "2026-01-13",
+        "account": "ACC009",
+        "name": "Entity 17",
+        "payee": "Payee 13",
+        "amount": "121.00",
+        "description": "ordinary payment",
+        "from": "ACC004",
+        "to": "ACC003"
+      }
+    },
+    {
+      "index": 13,
+      "previous": "77af6f0b3d7515e83edcd1ff8b68850373997735ea06ff3703e818985867173a",
+      "hash": "58883871ff86c9c3ecb3c06487aac513244dc3eef75f25efafa77904a0aeeb2e",
+      "event": {
+        "date": "2026-01-14",
+        "account": "ACC001",
+        "name": "Entity 17",
+        "payee": "Payee 15",
+        "amount": "2688.52",
+        "description": "ordinary payment",
+        "from": "ACC012",
+        "to": "ACC010"
+      }
+    },
+    {
+      "index": 14,
+      "previous": "58883871ff86c9c3ecb3c06487aac513244dc3eef75f25efafa77904a0aeeb2e",
+      "hash": "25d97842beca6dcf84054d41af4e3dccff05bcf97b81437c165d46b62f897250",
+      "event": {
+        "date": "2026-01-15",
+        "account": "ACC007",
+        "name": "Entity 16",
+        "payee": "Payee 03",
+        "amount": "1938.81",
+        "description": "ordinary payment",
+        "from": "ACC004",
+        "to": "ACC002"
+      }
+    },
+    {
+      "index": 15,
+      "previous": "25d97842beca6dcf84054d41af4e3dccff05bcf97b81437c165d46b62f897250",
+      "hash": "3c94e1dbcfbe068afbac0010e11d72fb521619377695e2de83b40938d034c35d",
+      "event": {
+        "date": "2026-01-16",
+        "account": "ACC011",
+        "name": "Entity 15",
+        "payee": "Payee 11",
+        "amount": "1888.24",
+        "description": "ordinary payment",
+        "from": "ACC009",
+        "to": "ACC005"
+      }
+    },
+    {
+      "index": 16,
+      "previous": "3c94e1dbcfbe068afbac0010e11d72fb521619377695e2de83b40938d034c35d",
+      "hash": "ddd34215c7d7d733a4dc6abe5bc45d209cdfaf1ce95149d5fbedcf258b616ece",
+      "event": {
+        "date": "2026-01-17",
+        "account": "ACC009",
+        "name": "Entity 13",
+        "payee": "Payee 11",
+        "amount": "3992.90",
+        "description": "ordinary payment",
+        "from": "ACC009",
+        "to": "ACC011"
+      }
+    },
+    {
+      "index": 17,
+      "previous": "ddd34215c7d7d733a4dc6abe5bc45d209cdfaf1ce95149d5fbedcf258b616ece",
+      "hash": "9268d5899893467d52f80616724472f8d5622a2dba668580362b3ce8de8b9931",
+      "event": {
+        "date": "2026-01-18",
+        "account": "ACC009",
+        "name": "Entity 16",
+        "payee": "Payee 13",
+        "amount": "3540.11",
+        "description": "ordinary payment",
+        "from": "ACC007",
+        "to": "ACC004"
+      }
+    },
+    {
+      "index": 18,
+      "previous": "9268d5899893467d52f80616724472f8d5622a2dba668580362b3ce8de8b9931",
+      "hash": "ca3d6206ff6fb44e67c70bf986b4eae162e810cb28a5299490f466f48b4fc5cb",
+      "event": {
+        "date": "2026-01-19",
+        "account": "ACC005",
+        "name": "Entity 09",
+        "payee": "Payee 01",
+        "amount": "151.77",
+        "description": "ordinary payment",
+        "from": "ACC011",
+        "to": "ACC010"
+      }
+    },
+    {
+      "index": 19,
+      "previous": "ca3d6206ff6fb44e67c70bf986b4eae162e810cb28a5299490f466f48b4fc5cb",
+      "hash": "5a1b64442d592ece36ce145a75446e9e2ddd6aae1002e47465a0ade72ca7e03f",
+      "event": {
+        "date": "2026-01-20",
+        "account": "ACC008",
+        "name": "Entity 17",
+        "payee": "Payee 15",
+        "amount": "1968.28",
+        "description": "ordinary payment",
+        "from": "ACC004",
+        "to": "ACC005"
+      }
+    },
+    {
+      "index": 20,
+      "previous": "5a1b64442d592ece36ce145a75446e9e2ddd6aae1002e47465a0ade72ca7e03f",
+      "hash": "c7a01e85de9ca90be0698bb155b68d1208301d8e084c3883bd1b8262af04d108",
+      "event": {
+        "date": "2026-01-21",
+        "account": "ACC012",
+        "name": "Entity 16",
+        "payee": "Payee 08",
+        "amount": "2054.84",
+        "description": "ordinary payment",
+        "from": "ACC008",
+        "to": "ACC007"
+      }
+    },
+    {
+      "index": 21,
+      "previous": "c7a01e85de9ca90be0698bb155b68d1208301d8e084c3883bd1b8262af04d108",
+      "hash": "bcdd5398f4ec9bddc7974b1781a9890226d129aecf311b0c9eb9b1109953cfbe",
+      "event": {
+        "date": "2026-01-22",
+        "account": "ACC009",
+        "name": "Entity 02",
+        "payee": "Payee 14",
+        "amount": "1174.48",
+        "description": "ordinary payment",
+        "from": "ACC008",
+        "to": "ACC002"
+      }
+    },
+    {
+      "index": 22,
+      "previous": "bcdd5398f4ec9bddc7974b1781a9890226d129aecf311b0c9eb9b1109953cfbe",
+      "hash": "426d949476f64b821e58fba7ebbe73aad82cb288096f687e304b08234d208f46",
+      "event": {
+        "date": "2026-01-23",
+        "account": "ACC008",
+        "name": "Entity 17",
+        "payee": "Payee 05",
+        "amount": "1822.62",
+        "description": "ordinary payment",
+        "from": "ACC003",
+        "to": "ACC007"
+      }
+    },
+    {
+      "index": 23,
+      "previous": "426d949476f64b821e58fba7ebbe73aad82cb288096f687e304b08234d208f46",
+      "hash": "321d570456bb2228656cd30900cb56b305cd5f44df9cc8d3835c43c40cc732cc",
+      "event": {
+        "date": "2026-01-24",
+        "account": "ACC012",
+        "name": "Entity 16",
+        "payee": "Payee 02",
+        "amount": "2601.22",
+        "description": "ordinary payment",
+        "from": "ACC008",
+        "to": "ACC006"
+      }
+    },
+    {
+      "index": 24,
+      "previous": "321d570456bb2228656cd30900cb56b305cd5f44df9cc8d3835c43c40cc732cc",
+      "hash": "f9cd6571987163e01b1e1b2bae73582aec5144cee0a9c4fc90e86248ec9c9d6e",
+      "event": {
+        "date": "2026-01-25",
+        "account": "ACC002",
+        "name": "Entity 07",
+        "payee": "Payee 12",
+        "amount": "3429.42",
+        "description": "ordinary payment",
+        "from": "ACC003",
+        "to": "ACC008"
+      }
+    },
+    {
+      "index": 25,
+      "previous": "f9cd6571987163e01b1e1b2bae73582aec5144cee0a9c4fc90e86248ec9c9d6e",
+      "hash": "f7aa4b738ae2749628efe6ec5d30e1a763fe11b205557fc3da2c987e1e686d52",
+      "event": {
+        "date": "2026-01-26",
+        "account": "ACC001",
+        "name": "Entity 03",
+        "payee": "Payee 01",
+        "amount": "1815.90",
+        "description": "ordinary payment",
+        "from": "ACC009",
+        "to": "ACC002"
+      }
+    },
+    {
+      "index": 26,
+      "previous": "f7aa4b738ae2749628efe6ec5d30e1a763fe11b205557fc3da2c987e1e686d52",
+      "hash": "10d012819cb99c15247108c2d932d04d83e487975784c83990095c1a6984f4d1",
+      "event": {
+        "date": "2026-01-27",
+        "account": "ACC010",
+        "name": "Entity 07",
+        "payee": "Payee 04",
+        "amount": "500.86",
+        "description": "ordinary payment",
+        "from": "ACC001",
+        "to": "ACC009"
+      }
+    },
+    {
+      "index": 27,
+      "previous": "10d012819cb99c15247108c2d932d04d83e487975784c83990095c1a6984f4d1",
+      "hash": "640d4c8b73eca423955a3321f428426be6dfeb6999dd47876547d351a62092b1",
+      "event": {
+        "date": "2026-01-28",
+        "account": "ACC005",
+        "name": "Entity 12",
+        "payee": "Payee 03",
+        "amount": "40.42",
+        "description": "ordinary payment",
+        "from": "ACC011",
+        "to": "ACC010"
+      }
+    },
+    {
+      "index": 28,
+      "previous": "640d4c8b73eca423955a3321f428426be6dfeb6999dd47876547d351a62092b1",
+      "hash": "4ad1de8672ae09809a7cd73ec238da87e6a4f568e87531f5050b40cf3ed516cd",
+      "event": {
+        "date": "2026-01-01",
+        "account": "ACC010",
+        "name": "Entity 16",
+        "payee": "Payee 12",
+        "amount": "2887.48",
+        "description": "ordinary payment",
+        "from": "ACC003",
+        "to": "ACC009"
+      }
+    },
+    {
+      "index": 29,
+      "previous": "4ad1de8672ae09809a7cd73ec238da87e6a4f568e87531f5050b40cf3ed516cd",
+      "hash": "3fcbc5349acca7ee46d9e12df44cd9887d8fd979c87a9e0ffe126c2d5dee36a8",
+      "event": {
+        "date": "2026-01-02",
+        "account": "ACC004",
+        "name": "Entity 16",
+        "payee": "Payee 10",
+        "amount": "542.24",
+        "description": "ordinary payment",
+        "from": "ACC010",
+        "to": "ACC012"
+      }
+    },
+    {
+      "index": 30,
+      "previous": "3fcbc5349acca7ee46d9e12df44cd9887d8fd979c87a9e0ffe126c2d5dee36a8",
+      "hash": "dc1ce6c51598c0fc50bd7a985d40ecfce672cfc0f0cc88a26c31687916ccffbd",
+      "event": {
+        "date": "2026-01-03",
+        "account": "ACC009",
+        "name": "Entity 10",
+        "payee": "Payee 02",
+        "amount": "1682.76",
+        "description": "ordinary payment",
+        "from": "ACC003",
+        "to": "ACC003"
+      }
+    },
+    {
+      "index": 31,
+      "previous": "dc1ce6c51598c0fc50bd7a985d40ecfce672cfc0f0cc88a26c31687916ccffbd",
+      "hash": "7694f2b65dde9bf106955acc7604052ed85e817cb059c5f586d50064106cd10a",
+      "event": {
+        "date": "2026-01-04",
+        "account": "ACC010",
+        "name": "Entity 10",
+        "payee": "Payee 09",
+        "amount": "1659.92",
+        "description": "ordinary payment",
+        "from": "ACC003",
+        "to": "ACC009"
+      }
+    },
+    {
+      "index": 32,
+      "previous": "7694f2b65dde9bf106955acc7604052ed85e817cb059c5f586d50064106cd10a",
+      "hash": "fd1d9638634060c4ca4d08cb21201003a6a6885ea2b1bf80e7506d5a2e9d7a01",
+      "event": {
+        "date": "2026-01-05",
+        "account": "ACC004",
+        "name": "Entity 13",
+        "payee": "Payee 01",
+        "amount": "3836.12",
+        "description": "ordinary payment",
+        "from": "ACC007",
+        "to": "ACC002"
+      }
+    },
+    {
+      "index": 33,
+      "previous": "fd1d9638634060c4ca4d08cb21201003a6a6885ea2b1bf80e7506d5a2e9d7a01",
+      "hash": "75add7071aa0520221d620d0a97caa9e6e7fff1f98f85f3312fc75d4acc5b15e",
+      "event": {
+        "date": "2026-01-06",
+        "account": "ACC001",
+        "name": "Entity 12",
+        "payee": "Payee 11",
+        "amount": "1426.54",
+        "description": "ordinary payment",
+        "from": "ACC001",
+        "to": "ACC001"
+      }
+    },
+    {
+      "index": 34,
+      "previous": "75add7071aa0520221d620d0a97caa9e6e7fff1f98f85f3312fc75d4acc5b15e",
+      "hash": "02738714fafd602ebc2ee898ef5ecb57e9d8ffb9a6965208f367b148c7296268",
+      "event": {
+        "date": "2026-01-07",
+        "account": "ACC009",
+        "name": "Entity 16",
+        "payee": "Payee 06",
+        "amount": "2737.52",
+        "description": "ordinary payment",
+        "from": "ACC008",
+        "to": "ACC006"
+      }
+    },
+    {
+      "index": 35,
+      "previous": "02738714fafd602ebc2ee898ef5ecb57e9d8ffb9a6965208f367b148c7296268",
+      "hash": "cae17cf62fa05bda243602c733986e7b39d07f4f974389b8b812d9e44c35106a",
+      "event": {
+        "date": "2026-01-08",
+        "account": "ACC002",
+        "name": "Entity 16",
+        "payee": "Payee 08",
+        "amount": "2295.04",
+        "description": "ordinary payment",
+        "from": "ACC003",
+        "to": "ACC003"
+      }
+    },
+    {
+      "index": 36,
+      "previous": "cae17cf62fa05bda243602c733986e7b39d07f4f974389b8b812d9e44c35106a",
+      "hash": "17f917f08be2f3e7602afc3596f011350fc26e6aed05cc62e389829c033fcf93",
+      "event": {
+        "date": "2026-01-09",
+        "account": "ACC010",
+        "name": "Entity 17",
+        "payee": "Payee 04",
+        "amount": "1745.76",
+        "description": "ordinary payment",
+        "from": "ACC006",
+        "to": "ACC008"
+      }
+    },
+    {
+      "index": 37,
+      "previous": "17f917f08be2f3e7602afc3596f011350fc26e6aed05cc62e389829c033fcf93",
+      "hash": "ba80494e71dc471c1585195a6b3a4d00efb0e2af48aae8d80f13caac13c28911",
+      "event": {
+        "date": "2026-01-10",
+        "account": "ACC010",
+        "name": "Entity 08",
+        "payee": "Payee 11",
+        "amount": "2849.31",
+        "description": "ordinary payment",
+        "from": "ACC009",
+        "to": "ACC007"
+      }
+    },
+    {
+      "index": 38,
+      "previous": "ba80494e71dc471c1585195a6b3a4d00efb0e2af48aae8d80f13caac13c28911",
+      "hash": "565ab16a72ed6c0238c8b2bd0d65f391cc99b557be80790ca4a8e97d2aef383e",
+      "event": {
+        "date": "2026-01-11",
+        "account": "ACC001",
+        "name": "Entity 07",
+        "payee": "Payee 11",
+        "amount": "3687.39",
+        "description": "ordinary payment",
+        "from": "ACC001",
+        "to": "ACC011"
+      }
+    },
+    {
+      "index": 39,
+      "previous": "565ab16a72ed6c0238c8b2bd0d65f391cc99b557be80790ca4a8e97d2aef383e",
+      "hash": "94a9d680a91173c0228b69de27ff4def4295984999e76e316a585e19a1d57165",
+      "event": {
+        "date": "2026-01-12",
+        "account": "ACC009",
+        "name": "Entity 02",
+        "payee": "Payee 08",
+        "amount": "3475.02",
+        "description": "ordinary payment",
+        "from": "ACC011",
+        "to": "ACC004"
+      }
+    },
+    {
+      "index": 40,
+      "previous": "94a9d680a91173c0228b69de27ff4def4295984999e76e316a585e19a1d57165",
+      "hash": "99c1267cb6be2c1cd0eb7ba15f8c418b4582fe70f21276c7af1793e8dc5d453c",
+      "event": {
+        "date": "2026-01-13",
+        "account": "ACC008",
+        "name": "Entity 01",
+        "payee": "Payee 03",
+        "amount": "2589.70",
+        "description": "ordinary payment",
+        "from": "ACC004",
+        "to": "ACC009"
+      }
+    },
+    {
+      "index": 41,
+      "previous": "99c1267cb6be2c1cd0eb7ba15f8c418b4582fe70f21276c7af1793e8dc5d453c",
+      "hash": "5d93c586027e4ca7797985c7a68eaa2318204116dff378e3245f561ef08d2799",
+      "event": {
+        "date": "2026-01-14",
+        "account": "ACC003",
+        "name": "Entity 06",
+        "payee": "Payee 11",
+        "amount": "3380.61",
+        "description": "ordinary payment",
+        "from": "ACC007",
+        "to": "ACC005"
+      }
+    },
+    {
+      "index": 42,
+      "previous": "5d93c586027e4ca7797985c7a68eaa2318204116dff378e3245f561ef08d2799",
+      "hash": "a52fea0325e5e633307b8182b6081835419a82e59a016352b9d1d50406b848a5",
+      "event": {
+        "date": "2026-01-15",
+        "account": "ACC007",
+        "name": "Entity 18",
+        "payee": "Payee 07",
+        "amount": "3474.82",
+        "description": "ordinary payment",
+        "from": "ACC007",
+        "to": "ACC005"
+      }
+    },
+    {
+      "index": 43,
+      "previous": "a52fea0325e5e633307b8182b6081835419a82e59a016352b9d1d50406b848a5",
+      "hash": "50bb1fae1ab1243f78cc7482a210834ca646f08055559390f1c1f6fd05734aa8",
+      "event": {
+        "date": "2026-01-16",
+        "account": "ACC003",
+        "name": "Entity 12",
+        "payee": "Payee 03",
+        "amount": "1068.51",
+        "description": "ordinary payment",
+        "from": "ACC008",
+        "to": "ACC007"
+      }
+    },
+    {
+      "index": 44,
+      "previous": "50bb1fae1ab1243f78cc7482a210834ca646f08055559390f1c1f6fd05734aa8",
+      "hash": "0f1c9593c2f251d06869aa256efe53d080218fef624721d92e6fe2008af82773",
+      "event": {
+        "date": "2026-01-17",
+        "account": "ACC005",
+        "name": "Entity 15",
+        "payee": "Payee 03",
+        "amount": "1316.64",
+        "description": "ordinary payment",
+        "from": "ACC008",
+        "to": "ACC008"
+      }
+    },
+    {
+      "index": 45,
+      "previous": "0f1c9593c2f251d06869aa256efe53d080218fef624721d92e6fe2008af82773",
+      "hash": "b2413c65ebc71118be1215b8ce2bc4f2bc859f61071ec8ef8dcf954f3078106e",
+      "event": {
+        "date": "2026-01-18",
+        "account": "ACC002",
+        "name": "Entity 17",
+        "payee": "Payee 13",
+        "amount": "2108.30",
+        "description": "ordinary payment",
+        "from": "ACC005",
+        "to": "ACC002"
+      }
+    },
+    {
+      "index": 46,
+      "previous": "b2413c65ebc71118be1215b8ce2bc4f2bc859f61071ec8ef8dcf954f3078106e",
+      "hash": "89eb4a03e3d9b536b84865a30970610699fcd61e60210ee42f19183ba7779687",
+      "event": {
+        "date": "2026-01-19",
+        "account": "ACC004",
+        "name": "Entity 08",
+        "payee": "Payee 01",
+        "amount": "3815.62",
+        "description": "ordinary payment",
+        "from": "ACC008",
+        "to": "ACC011"
+      }
+    },
+    {
+      "index": 47,
+      "previous": "89eb4a03e3d9b536b84865a30970610699fcd61e60210ee42f19183ba7779687",
+      "hash": "58e2022a1bcaa09345c5d57b4e07d3d284720e16d901258eb1d288616c7fcbb3",
+      "event": {
+        "date": "2026-01-20",
+        "account": "ACC006",
+        "name": "Entity 14",
+        "payee": "Payee 09",
+        "amount": "3137.59",
+        "description": "ordinary payment",
+        "from": "ACC011",
+        "to": "ACC003"
+      }
+    },
+    {
+      "index": 48,
+      "previous": "58e2022a1bcaa09345c5d57b4e07d3d284720e16d901258eb1d288616c7fcbb3",
+      "hash": "97e4f3ee74c948af89c911d39d880193f4e41121a6fdbf70755c99db7780be6b",
+      "event": {
+        "date": "2026-01-21",
+        "account": "ACC001",
+        "name": "Entity 12",
+        "payee": "Payee 14",
+        "amount": "643.90",
+        "description": "ordinary payment",
+        "from": "ACC009",
+        "to": "ACC011"
+      }
+    },
+    {
+      "index": 49,
+      "previous": "97e4f3ee74c948af89c911d39d880193f4e41121a6fdbf70755c99db7780be6b",
+      "hash": "4491d68e5c7d02b18303aef03dffe9d28b75bef2290c0cacbb10c188e754ecf8",
+      "event": {
+        "date": "2026-01-22",
+        "account": "ACC010",
+        "name": "Entity 18",
+        "payee": "Payee 04",
+        "amount": "456.58",
+        "description": "ordinary payment",
+        "from": "ACC012",
+        "to": "ACC005"
+      }
+    },
+    {
+      "index": 50,
+      "previous": "4491d68e5c7d02b18303aef03dffe9d28b75bef2290c0cacbb10c188e754ecf8",
+      "hash": "c78e1f5318d8a8c0500da9ef22d9e1ec006bf029d88c3206461138fe72505b29",
+      "event": {
+        "date": "2026-01-23",
+        "account": "ACC009",
+        "name": "Entity 19",
+        "payee": "Payee 12",
+        "amount": "873.45",
+        "description": "ordinary payment",
+        "from": "ACC005",
+        "to": "ACC010"
+      }
+    },
+    {
+      "index": 51,
+      "previous": "c78e1f5318d8a8c0500da9ef22d9e1ec006bf029d88c3206461138fe72505b29",
+      "hash": "7b3f63e18ab203b307c64c92f534550c70df5d49409fdb0f2ac01d28318413ff",
+      "event": {
+        "date": "2026-01-24",
+        "account": "ACC005",
+        "name": "Entity 18",
+        "payee": "Payee 03",
+        "amount": "423.79",
+        "description": "ordinary payment",
+        "from": "ACC005",
+        "to": "ACC002"
+      }
+    },
+    {
+      "index": 52,
+      "previous": "7b3f63e18ab203b307c64c92f534550c70df5d49409fdb0f2ac01d28318413ff",
+      "hash": "9956b0806a9bdf86d0e321049db28e3b27ff73d46f67ea134416d0dae5ef3f46",
+      "event": {
+        "date": "2026-01-25",
+        "account": "ACC007",
+        "name": "Entity 06",
+        "payee": "Payee 02",
+        "amount": "2744.50",
+        "description": "ordinary payment",
+        "from": "ACC006",
+        "to": "ACC012"
+      }
+    },
+    {
+      "index": 53,
+      "previous": "9956b0806a9bdf86d0e321049db28e3b27ff73d46f67ea134416d0dae5ef3f46",
+      "hash": "b7b707c67130f23adc28e308d9fc70747cf342f3a8ba228cd16ced7f5b75039a",
+      "event": {
+        "date": "2026-01-26",
+        "account": "ACC003",
+        "name": "Entity 04",
+        "payee": "Payee 09",
+        "amount": "1267.93",
+        "description": "ordinary payment",
+        "from": "ACC010",
+        "to": "ACC002"
+      }
+    },
+    {
+      "index": 54,
+      "previous": "b7b707c67130f23adc28e308d9fc70747cf342f3a8ba228cd16ced7f5b75039a",
+      "hash": "cb097d055a2c491f47de369e3d71ce947fa759661c827f10f230df50f00ae882",
+      "event": {
+        "date": "2026-01-27",
+        "account": "ACC005",
+        "name": "Entity 11",
+        "payee": "Payee 03",
+        "amount": "1058.22",
+        "description": "ordinary payment",
+        "from": "ACC002",
+        "to": "ACC001"
+      }
+    },
+    {
+      "index": 55,
+      "previous": "cb097d055a2c491f47de369e3d71ce947fa759661c827f10f230df50f00ae882",
+      "hash": "c9e08b3b43f6ba7b73604fb516a10a6ebf111c2ca5967bb67bfb5b4d486a537d",
+      "event": {
+        "date": "2026-01-28",
+        "account": "ACC007",
+        "name": "Entity 09",
+        "payee": "Payee 07",
+        "amount": "3862.42",
+        "description": "ordinary payment",
+        "from": "ACC001",
+        "to": "ACC002"
+      }
+    },
+    {
+      "index": 56,
+      "previous": "c9e08b3b43f6ba7b73604fb516a10a6ebf111c2ca5967bb67bfb5b4d486a537d",
+      "hash": "01d995c5f60a60450e9ce384463a4d22b88d2e6b747c6827fde5d089599da081",
+      "event": {
+        "date": "2026-01-01",
+        "account": "ACC004",
+        "name": "Entity 01",
+        "payee": "Payee 05",
+        "amount": "509.62",
+        "description": "ordinary payment",
+        "from": "ACC011",
+        "to": "ACC009"
+      }
+    },
+    {
+      "index": 57,
+      "previous": "01d995c5f60a60450e9ce384463a4d22b88d2e6b747c6827fde5d089599da081",
+      "hash": "5ae2a0467d5176169a90872aff0508b3f24970c7e5088d4ad934bfd8d4f1d2f7",
+      "event": {
+        "date": "2026-01-02",
+        "account": "ACC010",
+        "name": "Entity 12",
+        "payee": "Payee 06",
+        "amount": "3123.43",
+        "description": "ordinary payment",
+        "from": "ACC010",
+        "to": "ACC011"
+      }
+    },
+    {
+      "index": 58,
+      "previous": "5ae2a0467d5176169a90872aff0508b3f24970c7e5088d4ad934bfd8d4f1d2f7",
+      "hash": "c26c137cf0f376dace9ebcf13df887d47dc93a73e980082b21cafa710b28ab01",
+      "event": {
+        "date": "2026-01-03",
+        "account": "ACC011",
+        "name": "Entity 20",
+        "payee": "Payee 01",
+        "amount": "3700.48",
+        "description": "ordinary payment",
+        "from": "ACC006",
+        "to": "ACC010"
+      }
+    },
+    {
+      "index": 59,
+      "previous": "c26c137cf0f376dace9ebcf13df887d47dc93a73e980082b21cafa710b28ab01",
+      "hash": "e714920a9135149e5db5af2db0b295691f00b9ea42cff1e25c2672422f71064a",
+      "event": {
+        "date": "2026-01-04",
+        "account": "ACC004",
+        "name": "Entity 20",
+        "payee": "Payee 08",
+        "amount": "1715.97",
+        "description": "ordinary payment",
+        "from": "ACC011",
+        "to": "ACC002"
+      }
+    },
+    {
+      "index": 60,
+      "previous": "e714920a9135149e5db5af2db0b295691f00b9ea42cff1e25c2672422f71064a",
+      "hash": "3f678f4c2ff36cbd14cb7f897987f0173de0e7624dbbbd7d6552c36d20e7ebe3",
+      "event": {
+        "date": "2026-01-05",
+        "account": "ACC011",
+        "name": "Entity 12",
+        "payee": "Payee 14",
+        "amount": "2015.02",
+        "description": "ordinary payment",
+        "from": "ACC005",
+        "to": "ACC007"
+      }
+    },
+    {
+      "index": 61,
+      "previous": "3f678f4c2ff36cbd14cb7f897987f0173de0e7624dbbbd7d6552c36d20e7ebe3",
+      "hash": "bf0a3cbda3abff3b9b202476e0a7cbdaf59bf7efe341274e7473e38e750f5e54",
+      "event": {
+        "date": "2026-01-06",
+        "account": "ACC005",
+        "name": "Entity 12",
+        "payee": "Payee 01",
+        "amount": "2946.84",
+        "description": "ordinary payment",
+        "from": "ACC007",
+        "to": "ACC001"
+      }
+    },
+    {
+      "index": 62,
+      "previous": "bf0a3cbda3abff3b9b202476e0a7cbdaf59bf7efe341274e7473e38e750f5e54",
+      "hash": "98f41b97c0ff7ddf9c62f9349df837213d29203f109e3ccfe1644d61fbcf38dd",
+      "event": {
+        "date": "2026-01-07",
+        "account": "ACC005",
+        "name": "Entity 11",
+        "payee": "Payee 05",
+        "amount": "2913.96",
+        "description": "ordinary payment",
+        "from": "ACC002",
+        "to": "ACC005"
+      }
+    },
+    {
+      "index": 63,
+      "previous": "98f41b97c0ff7ddf9c62f9349df837213d29203f109e3ccfe1644d61fbcf38dd",
+      "hash": "4528a02279b621638a097fe24a2717c277616085af26e2cf6abb4bcc7b87df4d",
+      "event": {
+        "date": "2026-01-08",
+        "account": "ACC007",
+        "name": "Entity 11",
+        "payee": "Payee 10",
+        "amount": "3613.78",
+        "description": "ordinary payment",
+        "from": "ACC009",
+        "to": "ACC006"
+      }
+    },
+    {
+      "index": 64,
+      "previous": "4528a02279b621638a097fe24a2717c277616085af26e2cf6abb4bcc7b87df4d",
+      "hash": "0ee0af0b5b35be4a5cefbb5a41934cf3a790be632921b7585478ca91abd86a3d",
+      "event": {
+        "date": "2026-01-09",
+        "account": "ACC004",
+        "name": "Entity 18",
+        "payee": "Payee 01",
+        "amount": "2892.28",
+        "description": "ordinary payment",
+        "from": "ACC002",
+        "to": "ACC003"
+      }
+    },
+    {
+      "index": 65,
+      "previous": "0ee0af0b5b35be4a5cefbb5a41934cf3a790be632921b7585478ca91abd86a3d",
+      "hash": "b85b189c746fb86672af162464abc2d753d0df61a1f8f708a9de56dd851d2e6d",
+      "event": {
+        "date": "2026-01-10",
+        "account": "ACC010",
+        "name": "Entity 04",
+        "payee": "Payee 02",
+        "amount": "168.53",
+        "description": "ordinary payment",
+        "from": "ACC009",
+        "to": "ACC006"
+      }
+    },
+    {
+      "index": 66,
+      "previous": "b85b189c746fb86672af162464abc2d753d0df61a1f8f708a9de56dd851d2e6d",
+      "hash": "7667b952392b5b02fa599bba1fa579c63c31c584ac2af609002d18399d353774",
+      "event": {
+        "date": "2026-01-11",
+        "account": "ACC010",
+        "name": "Entity 10",
+        "payee": "Payee 01",
+        "amount": "1710.58",
+        "description": "ordinary payment",
+        "from": "ACC003",
+        "to": "ACC006"
+      }
+    },
+    {
+      "index": 67,
+      "previous": "7667b952392b5b02fa599bba1fa579c63c31c584ac2af609002d18399d353774",
+      "hash": "614f6aa02719e40bd24f8686fea0214c3b62d0d8f031b57810b5b62db3650d34",
+      "event": {
+        "date": "2026-01-12",
+        "account": "ACC007",
+        "name": "Entity 13",
+        "payee": "Payee 07",
+        "amount": "972.44",
+        "description": "ordinary payment",
+        "from": "ACC007",
+        "to": "ACC011"
+      }
+    },
+    {
+      "index": 68,
+      "previous": "614f6aa02719e40bd24f8686fea0214c3b62d0d8f031b57810b5b62db3650d34",
+      "hash": "1c0f43e7d3ce17660e3f31941748e483007d7ca4500534f7d0a2d73ae84364f8",
+      "event": {
+        "date": "2026-01-13",
+        "account": "ACC004",
+        "name": "Entity 05",
+        "payee": "Payee 03",
+        "amount": "2180.85",
+        "description": "ordinary payment",
+        "from": "ACC011",
+        "to": "ACC012"
+      }
+    },
+    {
+      "index": 69,
+      "previous": "1c0f43e7d3ce17660e3f31941748e483007d7ca4500534f7d0a2d73ae84364f8",
+      "hash": "2df616529ce991a282d722083ae149766b2ed7c4262764521ce8c2fbac2ca956",
+      "event": {
+        "date": "2026-01-14",
+        "account": "ACC009",
+        "name": "Entity 18",
+        "payee": "Payee 07",
+        "amount": "3558.80",
+        "description": "ordinary payment",
+        "from": "ACC003",
+        "to": "ACC004"
+      }
+    },
+    {
+      "index": 70,
+      "previous": "2df616529ce991a282d722083ae149766b2ed7c4262764521ce8c2fbac2ca956",
+      "hash": "9c96b0be064ac4134ec4c7984582e5e69d0f639fd75bbebef1015573e4c85bc1",
+      "event": {
+        "date": "2026-01-15",
+        "account": "ACC001",
+        "name": "Entity 01",
+        "payee": "Payee 05",
+        "amount": "2173.78",
+        "description": "ordinary payment",
+        "from": "ACC007",
+        "to": "ACC005"
+      }
+    },
+    {
+      "index": 71,
+      "previous": "9c96b0be064ac4134ec4c7984582e5e69d0f639fd75bbebef1015573e4c85bc1",
+      "hash": "14a62cf106f929412d0fa945df190c35907ac28e989e62664483ea80364749b7",
+      "event": {
+        "date": "2026-01-16",
+        "account": "ACC006",
+        "name": "Entity 05",
+        "payee": "Payee 11",
+        "amount": "2382.73",
+        "description": "ordinary payment",
+        "from": "ACC003",
+        "to": "ACC009"
+      }
+    },
+    {
+      "index": 72,
+      "previous": "14a62cf106f929412d0fa945df190c35907ac28e989e62664483ea80364749b7",
+      "hash": "804f9f66e5e62489ace085d1196fc89c2d6a4e757b9c1fb581f98e54f3b87b11",
+      "event": {
+        "date": "2026-01-17",
+        "account": "ACC001",
+        "name": "Entity 17",
+        "payee": "Payee 14",
+        "amount": "1075.59",
+        "description": "ordinary payment",
+        "from": "ACC011",
+        "to": "ACC009"
+      }
+    },
+    {
+      "index": 73,
+      "previous": "804f9f66e5e62489ace085d1196fc89c2d6a4e757b9c1fb581f98e54f3b87b11",
+      "hash": "d1268cffb2473a40edb4e591e78e4cadb9c19c8864c0cf56a5d588b20d846a71",
+      "event": {
+        "date": "2026-01-18",
+        "account": "ACC012",
+        "name": "Entity 11",
+        "payee": "Payee 01",
+        "amount": "2638.31",
+        "description": "ordinary payment",
+        "from": "ACC001",
+        "to": "ACC011"
+      }
+    },
+    {
+      "index": 74,
+      "previous": "d1268cffb2473a40edb4e591e78e4cadb9c19c8864c0cf56a5d588b20d846a71",
+      "hash": "c283836675b5b138b9997b35856a6e484653f42ae5f8170d1af3fa80100e1577",
+      "event": {
+        "date": "2026-01-19",
+        "account": "ACC004",
+        "name": "Entity 16",
+        "payee": "Payee 01",
+        "amount": "3881.37",
+        "description": "ordinary payment",
+        "from": "ACC011",
+        "to": "ACC009"
+      }
+    },
+    {
+      "index": 75,
+      "previous": "c283836675b5b138b9997b35856a6e484653f42ae5f8170d1af3fa80100e1577",
+      "hash": "def7ef6294b9a38f7cc452d296304a8c0b52725f3667acfa910ea139fa985833",
+      "event": {
+        "date": "2026-01-20",
+        "account": "ACC003",
+        "name": "Entity 13",
+        "payee": "Payee 12",
+        "amount": "3905.16",
+        "description": "ordinary payment",
+        "from": "ACC004",
+        "to": "ACC009"
+      }
+    },
+    {
+      "index": 76,
+      "previous": "def7ef6294b9a38f7cc452d296304a8c0b52725f3667acfa910ea139fa985833",
+      "hash": "2b8a506908d2a4190888f0bf6c22a9373cd5d10ce5819c1344df159dbece8edf",
+      "event": {
+        "date": "2026-01-21",
+        "account": "ACC005",
+        "name": "Entity 11",
+        "payee": "Payee 14",
+        "amount": "819.90",
+        "description": "ordinary payment",
+        "from": "ACC006",
+        "to": "ACC008"
+      }
+    },
+    {
+      "index": 77,
+      "previous": "2b8a506908d2a4190888f0bf6c22a9373cd5d10ce5819c1344df159dbece8edf",
+      "hash": "f409950d6d800ed17e56bb1ac195fb43e14c2b657cabf65158158ce9c1437c55",
+      "event": {
+        "date": "2026-01-22",
+        "account": "ACC011",
+        "name": "Entity 15",
+        "payee": "Payee 09",
+        "amount": "3249.52",
+        "description": "ordinary payment",
+        "from": "ACC011",
+        "to": "ACC010"
+      }
+    },
+    {
+      "index": 78,
+      "previous": "f409950d6d800ed17e56bb1ac195fb43e14c2b657cabf65158158ce9c1437c55",
+      "hash": "039521a8a49dc49bf6f035418fe662be929d612c2f024347fbf5e2969b2d0ae8",
+      "event": {
+        "date": "2026-01-23",
+        "account": "ACC005",
+        "name": "Entity 07",
+        "payee": "Payee 03",
+        "amount": "2519.51",
+        "description": "ordinary payment",
+        "from": "ACC003",
+        "to": "ACC008"
+      }
+    },
+    {
+      "index": 79,
+      "previous": "039521a8a49dc49bf6f035418fe662be929d612c2f024347fbf5e2969b2d0ae8",
+      "hash": "afac8e9f1fdbaa4b16795c38555545b4ed606c5d51c6a8c4505e8ff9281684d5",
+      "event": {
+        "date": "2026-01-24",
+        "account": "ACC001",
+        "name": "Entity 12",
+        "payee": "Payee 14",
+        "amount": "3822.88",
+        "description": "ordinary payment",
+        "from": "ACC009",
+        "to": "ACC012"
+      }
+    },
+    {
+      "index": 80,
+      "previous": "afac8e9f1fdbaa4b16795c38555545b4ed606c5d51c6a8c4505e8ff9281684d5",
+      "hash": "7ca7995c9d0533d2c57d2f23a69b83daa6310ffc8221271edc9d5af716b0b6b7",
+      "event": {
+        "date": "2026-02-03",
+        "account": "ACC999",
+        "name": "Structuring Demo",
+        "payee": "Structuring Demo",
+        "amount": "9500",
+        "description": "cash deposit",
+        "from": "ACC999",
+        "to": "ACC999"
+      }
+    },
+    {
+      "index": 81,
+      "previous": "7ca7995c9d0533d2c57d2f23a69b83daa6310ffc8221271edc9d5af716b0b6b7",
+      "hash": "b014cde4cb3dd5058056260c5d0c49772430efc2f957a319b2a5cc0b534ba683",
+      "event": {
+        "date": "2026-02-03",
+        "account": "ACC999",
+        "name": "Structuring Demo",
+        "payee": "Structuring Demo",
+        "amount": "9500",
+        "description": "cash deposit",
+        "from": "ACC999",
+        "to": "ACC999"
+      }
+    },
+    {
+      "index": 82,
+      "previous": "b014cde4cb3dd5058056260c5d0c49772430efc2f957a319b2a5cc0b534ba683",
+      "hash": "51cc6c8cfbb0646586b6c2f8186121612f4328af2b7f4c89cc970e44c5b9c005",
+      "event": {
+        "date": "2026-02-03",
+        "account": "ACC999",
+        "name": "Structuring Demo",
+        "payee": "Structuring Demo",
+        "amount": "9500",
+        "description": "cash deposit",
+        "from": "ACC999",
+        "to": "ACC999"
+      }
+    },
+    {
+      "index": 83,
+      "previous": "51cc6c8cfbb0646586b6c2f8186121612f4328af2b7f4c89cc970e44c5b9c005",
+      "hash": "c5a885b88c417e001c44756890979037b572a3b0f66ff3f5ba0a57841cb36258",
+      "event": {
+        "date": "2026-02-03",
+        "account": "ACC999",
+        "name": "Structuring Demo",
+        "payee": "Structuring Demo",
+        "amount": "9500",
+        "description": "cash deposit",
+        "from": "ACC999",
+        "to": "ACC999"
+      }
+    },
+    {
+      "index": 84,
+      "previous": "c5a885b88c417e001c44756890979037b572a3b0f66ff3f5ba0a57841cb36258",
+      "hash": "efeaadf0910a4ea640a6800e5d6b2c6ac779d490aebe6e0f93fc017f66098641",
+      "event": {
+        "date": "2026-02-04",
+        "account": "A",
+        "name": "Layer A",
+        "payee": "B",
+        "amount": "25000",
+        "from": "A",
+        "to": "B",
+        "description": "transfer"
+      }
+    },
+    {
+      "index": 85,
+      "previous": "efeaadf0910a4ea640a6800e5d6b2c6ac779d490aebe6e0f93fc017f66098641",
+      "hash": "d3edd718674a0166682b845e57d9ccaf12edf3e366ebca9cf60d79d04952401a",
+      "event": {
+        "date": "2026-02-04",
+        "account": "B",
+        "name": "Layer B",
+        "payee": "C",
+        "amount": "24900",
+        "from": "B",
+        "to": "C",
+        "description": "transfer"
+      }
+    },
+    {
+      "index": 86,
+      "previous": "d3edd718674a0166682b845e57d9ccaf12edf3e366ebca9cf60d79d04952401a",
+      "hash": "f40d45b503522520a46d87c9a010c801a8e4acd8615fe55bb826ad27bca0baed",
+      "event": {
+        "date": "2026-01-01",
+        "account": "ACC002",
+        "name": "Entity 11",
+        "payee": "Payee 09",
+        "amount": "3806.34",
+        "description": "ordinary payment",
+        "from": "ACC011",
+        "to": "ACC002"
+      }
+    }
+  ],
+  "integrity_ok": true,
+  "head": "f40d45b503522520a46d87c9a010c801a8e4acd8615fe55bb826ad27bca0baed",
+  "ml_risk": {
+    "summary": "87 ML scores",
+    "scores": [
+      {
+        "index": 0,
+        "risk": 0.7347
+      },
+      {
+        "index": 1,
+        "risk": 0.7437
+      },
+      {
+        "index": 2,
+        "risk": 0.782
+      },
+      {
+        "index": 3,
+        "risk": 0.8389
+      },
+      {
+        "index": 4,
+        "risk": 0.808
+      },
+      {
+        "index": 5,
+        "risk": 0.673
+      },
+      {
+        "index": 6,
+        "risk": 0.7036
+      },
+      {
+        "index": 7,
+        "risk": 0.8336
+      },
+      {
+        "index": 8,
+        "risk": 0.8249
+      },
+      {
+        "index": 9,
+        "risk": 0.781
+      },
+      {
+        "index": 10,
+        "risk": 0.6459
+      },
+      {
+        "index": 11,
+        "risk": 0.7622
+      },
+      {
+        "index": 12,
+        "risk": 0.86
+      },
+      {
+        "index": 13,
+        "risk": 0.8135
+      },
+      {
+        "index": 14,
+        "risk": 0.7065
+      },
+      {
+        "index": 15,
+        "risk": 0.6785
+      },
+      {
+        "index": 16,
+        "risk": 0.7738
+      },
+      {
+        "index": 17,
+        "risk": 0.7725
+      },
+      {
+        "index": 18,
+        "risk": 0.878
+      },
+      {
+        "index": 19,
+        "risk": 0.6421
+      },
+      {
+        "index": 20,
+        "risk": 0.6739
+      },
+      {
+        "index": 21,
+        "risk": 0.7762
+      },
+      {
+        "index": 22,
+        "risk": 0.6598
+      },
+      {
+        "index": 23,
+        "risk": 0.7293
+      },
+      {
+        "index": 24,
+        "risk": 0.7406
+      },
+      {
+        "index": 25,
+        "risk": 0.7802
+      },
+      {
+        "index": 26,
+        "risk": 0.8079
+      },
+      {
+        "index": 27,
+        "risk": 0.8978
+      },
+      {
+        "index": 28,
+        "risk": 0.8026
+      },
+      {
+        "index": 29,
+        "risk": 0.8054
+      },
+      {
+        "index": 30,
+        "risk": 0.7679
+      },
+      {
+        "index": 31,
+        "risk": 0.7654
+      },
+      {
+        "index": 32,
+        "risk": 0.768
+      },
+      {
+        "index": 33,
+        "risk": 0.7988
+      },
+      {
+        "index": 34,
+        "risk": 0.7866
+      },
+      {
+        "index": 35,
+        "risk": 0.6913
+      },
+      {
+        "index": 36,
+        "risk": 0.7601
+      },
+      {
+        "index": 37,
+        "risk": 0.796
+      },
+      {
+        "index": 38,
+        "risk": 0.7991
+      },
+      {
+        "index": 39,
+        "risk": 0.7751
+      },
+      {
+        "index": 40,
+        "risk": 0.7021
+      },
+      {
+        "index": 41,
+        "risk": 0.7207
+      },
+      {
+        "index": 42,
+        "risk": 0.7551
+      },
+      {
+        "index": 43,
+        "risk": 0.6933
+      },
+      {
+        "index": 44,
+        "risk": 0.8046
+      },
+      {
+        "index": 45,
+        "risk": 0.6737
+      },
+      {
+        "index": 46,
+        "risk": 0.7693
+      },
+      {
+        "index": 47,
+        "risk": 0.7562
+      },
+      {
+        "index": 48,
+        "risk": 0.8331
+      },
+      {
+        "index": 49,
+        "risk": 0.8126
+      },
+      {
+        "index": 50,
+        "risk": 0.7929
+      },
+      {
+        "index": 51,
+        "risk": 0.843
+      },
+      {
+        "index": 52,
+        "risk": 0.7698
+      },
+      {
+        "index": 53,
+        "risk": 0.6879
+      },
+      {
+        "index": 54,
+        "risk": 0.8067
+      },
+      {
+        "index": 55,
+        "risk": 0.7552
+      },
+      {
+        "index": 56,
+        "risk": 0.8075
+      },
+      {
+        "index": 57,
+        "risk": 0.803
+      },
+      {
+        "index": 58,
+        "risk": 0.7291
+      },
+      {
+        "index": 59,
+        "risk": 0.7678
+      },
+      {
+        "index": 60,
+        "risk": 0.6704
+      },
+      {
+        "index": 61,
+        "risk": 0.8401
+      },
+      {
+        "index": 62,
+        "risk": 0.8377
+      },
+      {
+        "index": 63,
+        "risk": 0.7568
+      },
+      {
+        "index": 64,
+        "risk": 0.8055
+      },
+      {
+        "index": 65,
+        "risk": 0.8478
+      },
+      {
+        "index": 66,
+        "risk": 0.7658
+      },
+      {
+        "index": 67,
+        "risk": 0.7539
+      },
+      {
+        "index": 68,
+        "risk": 0.7446
+      },
+      {
+        "index": 69,
+        "risk": 0.7742
+      },
+      {
+        "index": 70,
+        "risk": 0.7683
+      },
+      {
+        "index": 71,
+        "risk": 0.6731
+      },
+      {
+        "index": 72,
+        "risk": 0.8067
+      },
+      {
+        "index": 73,
+        "risk": 0.738
+      },
+      {
+        "index": 74,
+        "risk": 0.7761
+      },
+      {
+        "index": 75,
+        "risk": 0.7281
+      },
+      {
+        "index": 76,
+        "risk": 0.8231
+      },
+      {
+        "index": 77,
+        "risk": 0.7571
+      },
+      {
+        "index": 78,
+        "risk": 0.7909
+      },
+      {
+        "index": 79,
+        "risk": 0.7995
+      },
+      {
+        "index": 80,
+        "risk": 0.8584
+      },
+      {
+        "index": 81,
+        "risk": 0.8584
+      },
+      {
+        "index": 82,
+        "risk": 0.8584
+      },
+      {
+        "index": 83,
+        "risk": 0.8584
+      },
+      {
+        "index": 84,
+        "risk": 0.8538
+      },
+      {
+        "index": 85,
+        "risk": 0.8538
+      },
+      {
+        "index": 86,
+        "risk": 0.7347
+      }
+    ]
+  },
+  "rule_engine": {
+    "summary": "6 rule alerts"
+  },
+  "explanations": [
+    {
+      "subject": "Entity 11",
+      "reasons": [
+        "ML model risk is high (0.73)"
+      ],
+      "combined_score": 0.3674
+    },
+    {
+      "subject": "Entity 20",
+      "reasons": [
+        "ML model risk is high (0.74)"
+      ],
+      "combined_score": 0.3719
+    },
+    {
+      "subject": "Entity 16",
+      "reasons": [
+        "ML model risk is high (0.78)"
+      ],
+      "combined_score": 0.391
+    },
+    {
+      "subject": "Entity 20",
+      "reasons": [
+        "ML model risk is high (0.84)"
+      ],
+      "combined_score": 0.4194
+    },
+    {
+      "subject": "Entity 16",
+      "reasons": [
+        "ML model risk is high (0.81)"
+      ],
+      "combined_score": 0.404
+    },
+    {
+      "subject": "Entity 12",
+      "reasons": [
+        "ML model risk is medium (0.67)"
+      ],
+      "combined_score": 0.3365
+    },
+    {
+      "subject": "Entity 03",
+      "reasons": [
+        "ML model risk is high (0.70)"
+      ],
+      "combined_score": 0.3518
+    },
+    {
+      "subject": "Entity 10",
+      "reasons": [
+        "ML model risk is high (0.83)"
+      ],
+      "combined_score": 0.4168
+    },
+    {
+      "subject": "Entity 19",
+      "reasons": [
+        "ML model risk is high (0.82)"
+      ],
+      "combined_score": 0.4124
+    },
+    {
+      "subject": "Entity 15",
+      "reasons": [
+        "ML model risk is high (0.78)"
+      ],
+      "combined_score": 0.3905
+    },
+    {
+      "subject": "Entity 04",
+      "reasons": [
+        "ML model risk is medium (0.65)"
+      ],
+      "combined_score": 0.323
+    },
+    {
+      "subject": "Entity 17",
+      "reasons": [
+        "ML model risk is high (0.76)"
+      ],
+      "combined_score": 0.3811
+    },
+    {
+      "subject": "Entity 17",
+      "reasons": [
+        "ML model risk is high (0.86)"
+      ],
+      "combined_score": 0.43
+    },
+    {
+      "subject": "Entity 17",
+      "reasons": [
+        "ML model risk is high (0.81)"
+      ],
+      "combined_score": 0.4068
+    },
+    {
+      "subject": "Entity 16",
+      "reasons": [
+        "ML model risk is high (0.71)"
+      ],
+      "combined_score": 0.3533
+    },
+    {
+      "subject": "Entity 15",
+      "reasons": [
+        "ML model risk is medium (0.68)"
+      ],
+      "combined_score": 0.3392
+    },
+    {
+      "subject": "Entity 13",
+      "reasons": [
+        "ML model risk is high (0.77)"
+      ],
+      "combined_score": 0.3869
+    },
+    {
+      "subject": "Entity 16",
+      "reasons": [
+        "ML model risk is high (0.77)"
+      ],
+      "combined_score": 0.3862
+    },
+    {
+      "subject": "Entity 09",
+      "reasons": [
+        "ML model risk is high (0.88)"
+      ],
+      "combined_score": 0.439
+    },
+    {
+      "subject": "Entity 17",
+      "reasons": [
+        "ML model risk is medium (0.64)"
+      ],
+      "combined_score": 0.3211
+    },
+    {
+      "subject": "Entity 16",
+      "reasons": [
+        "ML model risk is medium (0.67)"
+      ],
+      "combined_score": 0.337
+    },
+    {
+      "subject": "Entity 02",
+      "reasons": [
+        "ML model risk is high (0.78)"
+      ],
+      "combined_score": 0.3881
+    },
+    {
+      "subject": "Entity 17",
+      "reasons": [
+        "ML model risk is medium (0.66)"
+      ],
+      "combined_score": 0.3299
+    },
+    {
+      "subject": "Entity 16",
+      "reasons": [
+        "ML model risk is high (0.73)"
+      ],
+      "combined_score": 0.3646
+    },
+    {
+      "subject": "Entity 07",
+      "reasons": [
+        "ML model risk is high (0.74)"
+      ],
+      "combined_score": 0.3703
+    },
+    {
+      "subject": "Entity 03",
+      "reasons": [
+        "ML model risk is high (0.78)"
+      ],
+      "combined_score": 0.3901
+    },
+    {
+      "subject": "Entity 07",
+      "reasons": [
+        "ML model risk is high (0.81)"
+      ],
+      "combined_score": 0.4039
+    },
+    {
+      "subject": "Entity 12",
+      "reasons": [
+        "ML model risk is high (0.90)"
+      ],
+      "combined_score": 0.4489
+    },
+    {
+      "subject": "Entity 16",
+      "reasons": [
+        "ML model risk is high (0.80)"
+      ],
+      "combined_score": 0.4013
+    },
+    {
+      "subject": "Entity 16",
+      "reasons": [
+        "ML model risk is high (0.81)"
+      ],
+      "combined_score": 0.4027
+    },
+    {
+      "subject": "Entity 10",
+      "reasons": [
+        "ML model risk is high (0.77)"
+      ],
+      "combined_score": 0.384
+    },
+    {
+      "subject": "Entity 10",
+      "reasons": [
+        "ML model risk is high (0.77)"
+      ],
+      "combined_score": 0.3827
+    },
+    {
+      "subject": "Entity 13",
+      "reasons": [
+        "ML model risk is high (0.77)"
+      ],
+      "combined_score": 0.384
+    },
+    {
+      "subject": "Entity 12",
+      "reasons": [
+        "ML model risk is high (0.80)"
+      ],
+      "combined_score": 0.3994
+    },
+    {
+      "subject": "Entity 16",
+      "reasons": [
+        "ML model risk is high (0.79)"
+      ],
+      "combined_score": 0.3933
+    },
+    {
+      "subject": "Entity 16",
+      "reasons": [
+        "ML model risk is medium (0.69)"
+      ],
+      "combined_score": 0.3457
+    },
+    {
+      "subject": "Entity 17",
+      "reasons": [
+        "ML model risk is high (0.76)"
+      ],
+      "combined_score": 0.38
+    },
+    {
+      "subject": "Entity 08",
+      "reasons": [
+        "ML model risk is high (0.80)"
+      ],
+      "combined_score": 0.398
+    },
+    {
+      "subject": "Entity 07",
+      "reasons": [
+        "ML model risk is high (0.80)"
+      ],
+      "combined_score": 0.3996
+    },
+    {
+      "subject": "Entity 02",
+      "reasons": [
+        "ML model risk is high (0.78)"
+      ],
+      "combined_score": 0.3876
+    },
+    {
+      "subject": "Entity 01",
+      "reasons": [
+        "ML model risk is high (0.70)"
+      ],
+      "combined_score": 0.351
+    },
+    {
+      "subject": "Entity 06",
+      "reasons": [
+        "ML model risk is high (0.72)"
+      ],
+      "combined_score": 0.3604
+    },
+    {
+      "subject": "Entity 18",
+      "reasons": [
+        "ML model risk is high (0.76)"
+      ],
+      "combined_score": 0.3775
+    },
+    {
+      "subject": "Entity 12",
+      "reasons": [
+        "ML model risk is medium (0.69)"
+      ],
+      "combined_score": 0.3467
+    },
+    {
+      "subject": "Entity 15",
+      "reasons": [
+        "ML model risk is high (0.80)"
+      ],
+      "combined_score": 0.4023
+    },
+    {
+      "subject": "Entity 17",
+      "reasons": [
+        "ML model risk is medium (0.67)"
+      ],
+      "combined_score": 0.3368
+    },
+    {
+      "subject": "Entity 08",
+      "reasons": [
+        "ML model risk is high (0.77)"
+      ],
+      "combined_score": 0.3846
+    },
+    {
+      "subject": "Entity 14",
+      "reasons": [
+        "ML model risk is high (0.76)"
+      ],
+      "combined_score": 0.3781
+    },
+    {
+      "subject": "Entity 12",
+      "reasons": [
+        "ML model risk is high (0.83)"
+      ],
+      "combined_score": 0.4165
+    },
+    {
+      "subject": "Entity 18",
+      "reasons": [
+        "ML model risk is high (0.81)"
+      ],
+      "combined_score": 0.4063
+    }
+  ],
+  "drift": {
+    "summary": "PSI 6.5612 (significant)",
+    "psi": 6.5612,
+    "level": "significant",
+    "needs_review": true
+  },
+  "run_id": 2
+}
